@@ -1,0 +1,78 @@
+/* Left block */
+
+.site-logo{
+    display: block;
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+}
+
+.menu-block{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.menu-general-text{
+    font-size: large;
+}
+
+.menu-link{
+    color: black;
+    text-decoration: none;
+    font-size: large;
+}
+
+.additional-menu-information{
+    width: 90%;
+    margin-left: 5%;
+}
+
+/* Header */
+
+.header-phrase{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+/* Main */
+
+.content-title{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.main-block-content{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.content-text{
+    font-size: large;
+}
+
+.click-image{
+    width: 400px;
+    height: 250;
+    margin-left: calc(50% - 200px);
+    display: block;
+}
+
+/* Right block */
+
+.right-subblock-content{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.thinker-photo, .source-photo{
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Footer */
+
+.footer-phrase{
+    margin-right: 10px;
+    margin-left: 10px;
+}
